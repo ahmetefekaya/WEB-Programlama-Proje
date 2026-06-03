@@ -1,0 +1,202 @@
+/* =======================================================
+   STAGE 3: Colors & Typography ONLY
+   IMPORTANT RULE: NO margin, NO padding anywhere in this file.
+   Content appears cramped — this is INTENTIONAL.
+   This demonstrates WHY the Box Model (Stage 4) is needed.
+   ======================================================= */
+
+/* Color & font variables */
+:root {
+    --red:     #e10600;
+    --yellow:  #f7c600;
+    --bg:      #0c0e12;
+    --surface: #13161e;
+    --surface2:#1c2030;
+    --border:  #2a3045;
+    --text:    #e8eaf0;
+    --muted:   #8890a8;
+}
+
+/* Base: font-family and color only — NO margin, NO padding */
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Roboto', sans-serif; /* Google Font — Stage 3 requirement */
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Stage 3: Google Font 'Orbitron' for all headings */
+h1, h2, h3 { font-family: 'Orbitron', sans-serif; }
+
+h1 { color: var(--red);    font-size: 2rem; }
+h2 { color: var(--yellow); font-size: 1.4rem; }
+h3 { color: #fff;          font-size: 1rem; }
+
+a { color: #fff; text-decoration: none; }
+a:hover { color: var(--red); }
+
+address { font-style: normal; }
+
+/* Stage 3: FontAwesome icons — red by default */
+i { color: var(--red); }
+
+/* Header — color and border only, NO padding */
+header {
+    background-color: #171c28;
+    border-bottom: 3px solid var(--red);
+    text-align: center;
+}
+
+.tagline {
+    color: var(--yellow);
+    font-family: 'Orbitron', sans-serif;
+    font-size: .85rem;
+    letter-spacing: 3px;
+}
+
+.subtitle { color: var(--muted); font-size: .88rem; }
+
+/* Nav — Stage 6 ile birebir aynı */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+}
+
+nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255,255,255,.05);
+    border: 1px solid var(--border);
+    border-radius: 50px;
+    font-size: .82rem;
+    font-weight: 700;
+    letter-spacing: .5px;
+    color: #fff;
+    text-decoration: none;
+}
+
+nav a i { color: var(--red); font-size: .8rem; }
+
+nav a:hover {
+    background: var(--red);
+    border-color: var(--red);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 14px rgba(225,6,0,.4);
+}
+nav a:hover i { color: #fff; }
+
+/* Section — surface color and border only */
+section {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+/* Tables — color only, NO cell padding */
+table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+
+caption { color: var(--muted); font-size: .78rem; font-style: italic; }
+
+thead th {
+    background-color: var(--red);
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: .78rem;
+    letter-spacing: .5px;
+    text-align: left;
+}
+
+tbody td {
+    background-color: var(--surface2);
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+}
+
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:hover td { background-color: #222840; }
+
+.gain       { color: #4dfa8a; font-weight: 700; }
+.price-cell { color: var(--yellow); font-weight: 700; }
+.closed     { color: var(--red); font-weight: 700; }
+.section-sub { color: var(--muted); }
+
+/* Stage Badges */
+.badge {
+    display: inline-block;
+    border-radius: 50px;
+    font-size: .75rem;
+    font-weight: 700;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: .5px;
+}
+.stage1 { background: rgba(100,200,100,.15); color: #6dda88; border: 1px solid #6dda88; }
+.stage2 { background: rgba(247,198,0,.15);   color: var(--yellow); border: 1px solid var(--yellow); }
+.stage3 { background: rgba(225,6,0,.15);     color: #ff5544; border: 1px solid #ff5544; }
+
+/* List colors */
+ul { color: var(--text); list-style: none; }
+li i { color: var(--red); }
+
+/* Image border */
+img {
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    max-width: 100%;
+    display: block;
+    height: auto;
+}
+
+/* Hero section image */
+.hero-image-wrap img {
+    max-width: 450px;
+    width: 100%;
+    height: auto;
+}
+
+/* Gallery images — uniform size */
+#gallery img {
+    width: 280px;
+    max-width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Footer */
+footer {
+    background-color: var(--surface);
+    border-top: 3px solid var(--red);
+    text-align: center;
+    color: var(--muted);
+    font-size: .88rem;
+}
+footer i { color: var(--red); }
+footer a { color: var(--yellow); }
+
+/* Action button — type="button" does nothing (no JS in Stage 3) */
+.btn-table {
+    background: linear-gradient(135deg, var(--red), #cc0500);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    font-size: .78rem;
+    font-weight: 700;
+    font-family: 'Roboto', sans-serif;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+}
+.btn-table:hover {
+    background: linear-gradient(135deg, var(--yellow), #e8b800);
+    color: #101114;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 12px rgba(247,198,0,.4);
+}
+.btn-table i { color: inherit; }
+.btn-table:hover i { color: #101114; }

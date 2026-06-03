@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>German Torque Garage – Stage 6: JavaScript &amp; DOM</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-inner">
+            <h1><i class="fa-solid fa-gauge-high"></i> German Torque Garage</h1>
+            <p class="tagline">BMW &bull; Mercedes-Benz &bull; Audi &bull; Porsche &bull; Volkswagen</p>
+            <p class="subtitle">Performance and style upgrades for German cars.</p>
+            <nav>
+                <a href="../stage1/index.html"><i class="fa-solid fa-house"></i> Landing</a>
+                <a href="../stage5/index.html"><i class="fa-solid fa-arrow-left"></i> Stage 5</a>
+                <a href="#about"><i class="fa-solid fa-flag-checkered"></i> About</a>
+                <a href="#services"><i class="fa-solid fa-screwdriver-wrench"></i> Services</a>
+                <a href="#performance"><i class="fa-solid fa-bolt"></i> Performance</a>
+                <a href="#wheels"><i class="fa-solid fa-circle-dot"></i> Wheels</a>
+                <a href="#gallery"><i class="fa-solid fa-images"></i> Gallery</a>
+                <a href="#products"><i class="fa-solid fa-cart-shopping"></i> Shop</a>
+                <a href="#cart"><i class="fa-solid fa-receipt"></i> Cart</a>
+                <a href="#contact"><i class="fa-solid fa-phone"></i> Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h2>Elevating German Engineering to the Next Level</h2>
+                <p>From Stage 1 to Stage 3 – professional ECU remapping, exhaust systems, body kits and more.</p>
+                <a href="#products" class="hero-btn"><i class="fa-solid fa-rocket"></i> Explore Packages</a>
+            </div>
+        </section>
+
+        <!-- CSS GRID CONTAINER -->
+        <div class="grid-container">
+
+            <section class="intro" id="about">
+                <h2><i class="fa-solid fa-flag-checkered"></i> Welcome to German Torque Garage</h2>
+                <p>German Torque Garage is a specialist tuning workshop dedicated to BMW, Mercedes-Benz, Audi,
+                    Volkswagen, and Porsche. We deliver professional ECU remapping, custom exhaust systems, sport
+                    suspension setups, aerodynamic body kits, premium wheel packages, and top-tier detailing — all under
+                    one roof.</p>
+            </section>
+
+            <section class="services" id="services">
+                <h2><i class="fa-solid fa-screwdriver-wrench"></i> Our Services</h2>
+                <ul class="service-list">
+                    <li><i class="fa-solid fa-microchip"></i> ECU Remapping (Stage 1–3)</li>
+                    <li><i class="fa-solid fa-fire"></i> Performance Exhaust Installation</li>
+                    <li><i class="fa-solid fa-car-burst"></i> Sport Suspension Setup</li>
+                    <li><i class="fa-solid fa-car-side"></i> Body Kit &amp; Wrap Installation</li>
+                    <li><i class="fa-solid fa-circle-dot"></i> Wheel &amp; Tire Packages</li>
+                    <li><i class="fa-solid fa-spray-can-sparkles"></i> Ceramic Coating &amp; Detailing</li>
+                    <li><i class="fa-solid fa-film"></i> Window Tinting &amp; PPF</li>
+                    <li><i class="fa-solid fa-cubes"></i> Carbon Fibre Parts &amp; Aero</li>
+                </ul>
+            </section>
+
+            <section class="perf-tables full-width" id="performance">
+                <h2><i class="fa-solid fa-bolt"></i> Performance Software Packages</h2>
+                <p class="section-sub">Unlock your vehicle's true potential.</p>
+
+                <h3>BMW M340i (B58 Engine)</h3>
+                <div class="table-wrap">
+                    <table>
+                        <caption>Stage 1–3 tuning packages for BMW M340i</caption>
+                        <thead>
+                            <tr>
+                                <th>Package</th>
+                                <th>Stock Power</th>
+                                <th>New Power</th>
+                                <th>Gain</th>
+                                <th>Torque</th>
+                                <th>Price</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="badge stage1">Stage 1</span></td>
+                                <td>374 HP</td>
+                                <td>420 HP</td>
+                                <td class="gain">+46 HP</td>
+                                <td>550 Nm</td>
+                                <td class="price-cell">€490</td>
+                                <td><button class="btn-table" data-name="BMW M340i – Stage 1 Remap" data-price="490"><i class="fa-solid fa-cart-plus"></i> Add</button></td>
+                            </tr>
+                            <tr>
+                                <td><span class="badge stage2">Stage 2</span></td>
+                                <td>374 HP</td>
+                                <td>480 HP</td>
+                                <td class="gain">+106 HP</td>
+                                <td>620 Nm</td>
+                                <td class="price-cell">€850</td>
+                                <td><button class="btn-table" data-name="BMW M340i – Stage 2 Remap" data-price="850"><i class="fa-solid fa-cart-plus"></i> Add</button></td>
+                            </tr>
+                            <tr>
+                                <td><span class="badge stage3">Stage 3</span></td>
+                                <td>374 HP</td>
+                                <td>550 HP</td>
+                                <td class="gain">+176 HP</td>
+                                <td>700 Nm</td>
+                                <td class="price-cell">€1,990</td>
+                                <td><button class="btn-table" data-name="BMW M340i – Stage 3 Remap" data-price="1990"><i class="fa-solid fa-cart-plus"></i> Add</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>Mercedes-AMG C63 (M177 Engine)</h3>
+                <div class="table-wrap">
+                    <table>
+                        <caption>Stage 1–3 tuning packages for Mercedes-AMG C63</caption>
+                        <thead>
+                            <tr>
+                                <th>Package</th>
+                                <th>Stock Power</th>
+                                <th>New Power</th>
+                                <th>Gain</th>
+                                <th>Torque</th>
+                                <th>Price</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="badge stage1">Stage 1</span></td>
+                                <td>476 HP</td>
+                                <td>540 HP</td>
+                                <td class="gain">+64 HP</td>
+                                <td>680 Nm</td>
+                                <td class="price-cell">€590</td>
+                                <td><button class="btn-table" data-name="AMG C63 – Stage 1 Remap" data-price="590"><i class="fa-solid fa-cart-plus"></i> Add</button></td>
+                            </tr>
+                            <tr>
+                                <td><span class="badge stage2">Stage 2</span></td>
+                                <td>476 HP</td>
+                                <td>620 HP</td>
+                                <td class="gain">+144 HP</td>
+                                <td>780 Nm</td>
+                                <td class="price-cell">€1,200</td>
+                                <td><button class="btn-table" data-name="AMG C63 – Stage 2 Remap" data-price="1200"><i class="fa-solid fa-cart-plus"></i> Add</button></td>
+                            </tr>
+                            <tr>
+                                <td><span class="badge stage3">Stage 3</span></td>
+                                <td>476 HP</td>
+                                <td>720 HP</td>
+                                <td class="gain">+244 HP</td>
+                                <td>900 Nm</td>
+                                <td class="price-cell">€3,190</td>
+                                <td><button class="btn-table" data-name="AMG C63 – Stage 3 Remap" data-price="3190"><i class="fa-solid fa-cart-plus"></i> Add</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="wheel-table full-width" id="wheels">
+                <h2><i class="fa-solid fa-circle-dot"></i> Wheel Catalogue</h2>
+                <div class="table-wrap">
+                    <table>
+                        <caption>Premium forged and flow-formed wheels (set of 4)</caption>
+                        <thead>
+                            <tr>
+                                <th>Model</th>
+                                <th>Brand</th>
+                                <th>Size</th>
+                                <th>ET Offset</th>
+                                <th>Finish</th>
+                                <th>Price (4 pcs)</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>GTS-R Flow Formed</td>
+                                <td>BBS</td>
+                                <td>19×8.5</td>
+                                <td>ET35</td>
+                                <td>Satin Black</td>
+                                <td class="price-cell">€1,800</td>
+                                <td><button class="btn-table" data-name="BBS GTS-R Flow Formed 19&quot;" data-price="1800"><i class="fa-solid fa-cart-plus"></i> Add</button></td>
+                            </tr>
+                            <tr>
+                                <td>RF-2 Rotary Forged</td>
+                                <td>Vossen</td>
+                                <td>20×9</td>
+                                <td>ET42</td>
+                                <td>Gloss Graphite</td>
+                                <td class="price-cell">€2,500</td>
+                                <td><button class="btn-table" data-name="Vossen RF-2 Rotary Forged 20&quot;" data-price="2500"><i class="fa-solid fa-cart-plus"></i> Add</button></td>
+                            </tr>
+                            <tr>
+                                <td>ZP.Forged 15</td>
+                                <td>Z-Performance</td>
+                                <td>19×9.5</td>
+                                <td>ET38</td>
+                                <td>Brushed Bronze</td>
+                                <td class="price-cell">€1,380</td>
+                                <td><button class="btn-table" data-name="Z-Performance ZP.Forged 15&quot;" data-price="1380"><i class="fa-solid fa-cart-plus"></i> Add</button></td>
+                            </tr>
+                            <tr>
+                                <td>GT7 Monoblock</td>
+                                <td>HRE</td>
+                                <td>21×10</td>
+                                <td>ET45</td>
+                                <td>Frozen Dark Clear</td>
+                                <td class="price-cell">€4,750</td>
+                                <td><button class="btn-table" data-name="HRE GT7 Monoblock 21&quot;" data-price="4750"><i class="fa-solid fa-cart-plus"></i> Add</button></td>
+                            </tr>
+                            <tr>
+                                <td>M52R</td>
+                                <td>Brixton Forged</td>
+                                <td>20×10.5</td>
+                                <td>ET40</td>
+                                <td>Satin Gunmetal</td>
+                                <td class="price-cell">€3,840</td>
+                                <td><button class="btn-table" data-name="Brixton Forged M52R 20&quot;" data-price="3840"><i class="fa-solid fa-cart-plus"></i> Add</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="gallery full-width" id="gallery">
+                <h2><i class="fa-solid fa-images"></i> Our Projects – Before &amp; After</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <p class="gallery-label"><i class="fa-solid fa-circle-xmark"></i> BMW M4 – Before</p>
+                        <img src="../images/bmw_m4_before.png"
+                            alt="BMW M4 stock before modification" width="600">
+                    </div>
+                    <div class="gallery-item">
+                        <p class="gallery-label"><i class="fa-solid fa-circle-check"></i> BMW M4 – After</p>
+                        <img src="../images/bmw_m4_after.png"
+                            alt="BMW M4 after modification with body kit" width="600">
+                    </div>
+                    <div class="gallery-item">
+                        <p class="gallery-label"><i class="fa-solid fa-circle-xmark"></i> Mercedes AMG – Before</p>
+                        <img src="../images/amg_c63_before.png"
+                            alt="Mercedes-AMG before modification" width="600">
+                    </div>
+                    <div class="gallery-item">
+                        <p class="gallery-label"><i class="fa-solid fa-circle-check"></i> Mercedes AMG – After</p>
+                        <img src="../images/amg_c63_after.png"
+                            alt="Mercedes-AMG after modification" width="600">
+                    </div>
+                </div>
+            </section>
+
+            <!-- STAGE 6: Product selection shop -->
+            <section class="packages full-width" id="products">
+                <h2><i class="fa-solid fa-cart-shopping"></i> Select Your Tuning Package</h2>
+                <p class="section-sub">Click any package to add it to your cart.</p>
+                <div class="product-grid">
+                    <!-- ECU Remap: BMW M4 F82 sunset front view -->
+                    <div class="product-card">
+                        <img class="card-img" src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=700&q=85&fit=crop&crop=center" alt="BMW M4 F82 ECU remap tuning">
+                        <div class="card-body">
+                            <i class="fa-solid fa-microchip card-icon"></i>
+                            <h3>ECU Remap</h3>
+                            <p>Optimized engine software for better power and torque.</p>
+                            <p class="price">€450</p>
+                            <button data-name="ECU Remap" data-price="450"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Sport Exhaust: Mercedes-AMG GT red performance -->
+                    <div class="product-card">
+                        <img class="card-img" src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=700&q=85&fit=crop&crop=center" alt="Mercedes-AMG GT red sport exhaust">
+                        <div class="card-body">
+                            <i class="fa-solid fa-fire card-icon"></i>
+                            <h3>Sport Exhaust</h3>
+                            <p>Performance exhaust system with a deeper, aggressive sound.</p>
+                            <p class="price">€900</p>
+                            <button data-name="Sport Exhaust" data-price="900"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Body Kit: Mercedes-AMG GT-R grey/gold wide body -->
+                    <div class="product-card">
+                        <img class="card-img" src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=700&q=85&fit=crop&crop=center" alt="Mercedes-AMG GT-R wide body kit">
+                        <div class="card-body">
+                            <i class="fa-solid fa-car-side card-icon"></i>
+                            <h3>Body Kit</h3>
+                            <p>Aggressive exterior styling package for German cars.</p>
+                            <p class="price">€1,200</p>
+                            <button data-name="Body Kit" data-price="1200"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Ceramic Coating: Audi R8 gloss finish -->
+                    <div class="product-card">
+                        <img class="card-img" src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=700&q=85&fit=crop&crop=center" alt="Audi R8 ceramic coating gloss finish">
+                        <div class="card-body">
+                            <i class="fa-solid fa-spray-can-sparkles card-icon"></i>
+                            <h3>Ceramic Coating</h3>
+                            <p>Paint protection and glossy showroom finish.</p>
+                            <p class="price">€600</p>
+                            <button data-name="Ceramic Coating" data-price="600"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Carbon Splitter: Audi RS rear city night -->
+                    <div class="product-card">
+                        <img class="card-img" src="https://images.unsplash.com/photo-1493238792000-8113da705763?w=700&q=85&fit=crop&crop=center" alt="Audi RS carbon aero splitter">
+                        <div class="card-body">
+                            <i class="fa-solid fa-cubes card-icon"></i>
+                            <h3>Carbon Splitter</h3>
+                            <p>BMW M3/M4 G80/G82 compatible – OEM fitment.</p>
+                            <p class="price">€750</p>
+                            <button data-name="Carbon Splitter" data-price="750"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Akrapovic Exhaust: Porsche 911 GT3 snow mountain -->
+                    <div class="product-card">
+                        <img class="card-img" src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?w=700&q=85&fit=crop&crop=center" alt="Porsche 911 GT3 Akrapovic exhaust">
+                        <div class="card-body">
+                            <i class="fa-solid fa-fire-flame-curved card-icon"></i>
+                            <h3>Akrapovic Exhaust</h3>
+                            <p>Titanium, valve-controlled, dramatic sound upgrade.</p>
+                            <p class="price">€3,850</p>
+                            <button data-name="Akrapovic Exhaust" data-price="3850"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Window Tinting & PPF: BMW 4-series sleek blue side view -->
+                    <div class="product-card">
+                        <img class="card-img" src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=700&q=85&fit=crop&crop=center" alt="BMW 4-series window tinting PPF">
+                        <div class="card-body">
+                            <i class="fa-solid fa-film card-icon"></i>
+                            <h3>Window Tinting & PPF</h3>
+                            <p>UV-blocking ceramic tint + full paint protection film.</p>
+                            <p class="price">€850</p>
+                            <button data-name="Window Tinting & PPF" data-price="850"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Sport Suspension Setup: Porsche Panamera lowered stance -->
+                    <div class="product-card">
+                        <img class="card-img" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=700&q=85&fit=crop&crop=center" alt="Porsche Panamera sport suspension lowered stance">
+                        <div class="card-body">
+                            <i class="fa-solid fa-angles-down card-icon"></i>
+                            <h3>Sport Suspension Setup</h3>
+                            <p>KW / H&amp;R coilover kit with custom ride height alignment.</p>
+                            <p class="price">€1,100</p>
+                            <button data-name="Sport Suspension Setup" data-price="1100"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- STAGE 6: Cart — dynamically updated by script.js -->
+            <section class="cart full-width" id="cart">
+                <h2><i class="fa-solid fa-receipt"></i> Your Cart</h2>
+                <ul id="selected-list">
+                    <li class="empty-msg">No packages selected yet.</li>
+                </ul>
+                <div class="cart-footer">
+                    <p id="total-price">Total: <span id="total-value">€0</span></p>
+                    <button id="clear-cart"><i class="fa-solid fa-trash"></i> Clear Cart</button>
+                </div>
+            </section>
+
+            <section class="hours" id="hours">
+                <h2><i class="fa-solid fa-clock"></i> Working Hours</h2>
+                <div class="table-wrap">
+                    <table>
+                        <caption>Workshop opening hours</caption>
+                        <thead>
+                            <tr>
+                                <th>Day</th>
+                                <th>Opening Hours</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Monday – Friday</td>
+                                <td>09:00 – 19:00</td>
+                            </tr>
+                            <tr>
+                                <td>Saturday</td>
+                                <td>10:00 – 17:00</td>
+                            </tr>
+                            <tr>
+                                <td>Sunday</td>
+                                <td class="closed">Closed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="contact" id="contact">
+                <h2><i class="fa-solid fa-phone"></i> Contact Us</h2>
+                <address>
+                    <p><i class="fa-solid fa-envelope"></i> info@germantorquegarage.com</p>
+                    <p><i class="fa-solid fa-phone"></i> +90 212 555 0 999</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Maslak, Sarıyer / Istanbul, Turkey</p>
+                </address>
+            </section>
+
+        </div><!-- /.grid-container -->
+    </main>
+
+    <footer>
+        <p><i class="fa-solid fa-gauge-high"></i> German Torque Garage &mdash; IST4130 Web Project &copy; 2026</p>
+        <ul class="footer-team">
+            <li>Ahmet Efe Kaya – Project Leader &amp; Developer</li>
+            <li>Emre Durak – Developer</li>
+        </ul>
+        <p><a href="../stage1/index.html">Back to Landing Page</a></p>
+    </footer>
+
+    <!-- Stage 6: JavaScript for cart interaction -->
+    <script src="script.js"></script>
+</body>
+
+</html>

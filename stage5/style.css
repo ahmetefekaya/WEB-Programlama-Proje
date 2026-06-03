@@ -1,0 +1,302 @@
+/* =======================================================
+   STAGE 5: Modern Layout — CSS Grid
+   Builds on Stage 4 (all margin/padding kept).
+   Main layout created using CSS Grid with named areas.
+
+   Grid layout diagram:
+   +------------------------------+----------------+
+   |         about (2fr)          | services (1fr) |
+   +----------------------------------------------+
+   |          performance (full width)            |
+   +----------------------------------------------+
+   |             wheels (full width)              |
+   +----------------------------------------------+
+   |             gallery (full width)             |
+   +------------------------------+----------------+
+   |          hours               |    contact     |
+   +------------------------------+----------------+
+   ======================================================= */
+
+:root {
+    --red:     #e10600;
+    --yellow:  #f7c600;
+    --bg:      #0c0e12;
+    --surface: #13161e;
+    --surface2:#1c2030;
+    --border:  #2a3045;
+    --text:    #e8eaf0;
+    --muted:   #8890a8;
+    --radius:  12px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Roboto', sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+h1, h2, h3 { font-family: 'Orbitron', sans-serif; }
+h1 { color: var(--red);    font-size: 2rem; }
+h2 { color: var(--yellow); font-size: 1.4rem; margin-bottom: 14px; }
+h3 { color: #fff;          font-size: 1rem;  margin-bottom: 8px; margin-top: 24px; }
+
+a { color: #fff; text-decoration: none; }
+a:hover { color: var(--red); }
+address { font-style: normal; }
+i { color: var(--red); }
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #0d1018, #171c28);
+    border-bottom: 3px solid var(--red);
+    text-align: center;
+    padding: 32px 20px 24px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 20px rgba(0,0,0,.7);
+}
+.tagline {
+    color: var(--yellow);
+    font-family: 'Orbitron', sans-serif;
+    font-size: .85rem;
+    letter-spacing: 3px;
+    margin: 8px 0 4px;
+}
+.subtitle { color: var(--muted); font-size: .88rem; }
+
+/* NAV — Flexbox for alignment, Stage 6 ile birebir aynı */
+nav {
+    margin-top: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+}
+nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255,255,255,.05);
+    border: 1px solid var(--border);
+    border-radius: 50px;
+    padding: 7px 16px;
+    font-size: .82rem;
+    font-weight: 700;
+    letter-spacing: .5px;
+    color: #fff;
+    transition: all .25s ease;
+}
+nav a i { color: var(--red); font-size: .8rem; }
+nav a:hover {
+    background: var(--red);
+    border-color: var(--red);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 14px rgba(225,6,0,.4);
+}
+nav a:hover i { color: #fff; }
+
+/* ===================================================
+   STAGE 5: CSS Grid — <main> is the grid container
+   =================================================== */
+main {
+    display: grid;                          /* enable CSS Grid */
+    max-width: 1200px;
+    margin: 40px auto 60px;
+    padding: 0 24px;
+    grid-template-columns: 2fr 1fr;        /* two columns: 2/3 + 1/3 */
+    grid-template-areas:                   /* named areas for each section */
+        "about      services"
+        "perf       perf"
+        "wheels     wheels"
+        "gallery    gallery"
+        "hours      contact";
+    gap: 24px;                             /* gap between grid cells */
+}
+
+/* Assign sections to named grid areas */
+#about       { grid-area: about; display: flex; flex-direction: column; justify-content: center; }
+#services    { grid-area: services; }
+#performance { grid-area: perf; }
+#wheels      { grid-area: wheels; }
+#gallery     { grid-area: gallery; }
+#hours       { grid-area: hours; }
+#contact     { grid-area: contact; }
+
+/* SECTION BASE */
+section {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    transition: border-color .3s, box-shadow .3s;
+}
+section:hover { border-color: rgba(225,6,0,.5); box-shadow: 0 0 20px rgba(225,6,0,.1); }
+
+.section-sub { color: var(--muted); margin-bottom: 18px; }
+
+/* TABLES */
+.table-wrap { overflow-x: auto; margin-top: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: .9rem; margin-bottom: 8px; }
+caption {
+    caption-side: bottom;
+    color: var(--muted); font-size: .78rem; font-style: italic;
+    padding: 6px; text-align: left;
+}
+thead th {
+    background-color: var(--red);
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: .78rem;
+    padding: 12px 14px;
+    text-align: left;
+}
+tbody td {
+    background-color: var(--surface2);
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+    padding: 10px 14px;
+}
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:hover td { background-color: #222840; }
+
+.gain       { color: #4dfa8a; font-weight: 700; }
+.price-cell { color: var(--yellow); font-weight: 700; }
+.closed     { color: var(--red); font-weight: 700; }
+
+/* Stage Badges */
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 50px;
+    font-size: .75rem;
+    font-weight: 700;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: .5px;
+}
+.stage1 { background: rgba(100,200,100,.15); color: #6dda88; border: 1px solid #6dda88; }
+.stage2 { background: rgba(247,198,0,.15);   color: var(--yellow); border: 1px solid var(--yellow); }
+.stage3 { background: rgba(225,6,0,.15);     color: #ff5544; border: 1px solid #ff5544; }
+
+/* GALLERY — inner grid inside the gallery section */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 equal columns */
+    gap: 14px;
+    margin-top: 12px;
+}
+.gallery-label {
+    font-size: .78rem;
+    color: var(--muted);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.gallery-label .fa-circle-xmark { color: var(--red); }
+.gallery-label .fa-circle-check { color: #4dfa8a; }
+.gallery-item img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    display: block;
+    transition: transform .3s, box-shadow .3s;
+}
+.gallery-item img:hover { transform: scale(1.03); box-shadow: 0 6px 20px rgba(225,6,0,.3); }
+
+/* About section image */
+.section-img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid var(--border);
+    display: block;
+    margin-top: 16px;
+}
+
+/* Hero section image */
+.hero-image-wrap img {
+    max-width: 450px;
+    width: 100%;
+    height: auto;
+}
+
+/* LISTS */
+ul { list-style: none; padding: 0; }
+li { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--border); }
+li:last-child { border-bottom: none; }
+li i { color: var(--red); width: 18px; }
+
+/* ADDRESS */
+address p { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--border); }
+address p:last-child { border-bottom: none; }
+
+/* FOOTER */
+footer {
+    background-color: var(--surface);
+    border-top: 3px solid var(--red);
+    text-align: center;
+    color: var(--muted);
+    font-size: .88rem;
+    padding: 28px 20px;
+}
+footer p { margin-bottom: 6px; }
+footer i { color: var(--red); }
+footer a { color: var(--yellow); }
+
+/* Action button — type="button" does nothing (no JS in Stage 5) */
+.btn-table {
+    background: linear-gradient(135deg, var(--red), #cc0500);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 6px 14px;
+    font-size: .78rem;
+    font-weight: 700;
+    font-family: 'Roboto', sans-serif;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+    transition: all .2s;
+}
+.btn-table:hover {
+    background: linear-gradient(135deg, var(--yellow), #e8b800);
+    color: #101114;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 12px rgba(247,198,0,.4);
+}
+.btn-table i { color: inherit; }
+.btn-table:hover i { color: #101114; }
+
+/* RESPONSIVE — grid collapses to single column on mobile */
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "about"
+            "services"
+            "perf"
+            "wheels"
+            "gallery"
+            "hours"
+            "contact";
+    }
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+    .gallery-grid { grid-template-columns: 1fr; }
+}

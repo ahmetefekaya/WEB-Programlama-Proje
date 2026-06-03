@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>German Torque Garage – Stage 5: CSS Grid Layout</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1><i class="fa-solid fa-gauge-high"></i> German Torque Garage</h1>
+        <p class="tagline">BMW &bull; Mercedes-Benz &bull; Audi &bull; Porsche &bull; Volkswagen</p>
+        <p class="subtitle">Performance and style upgrades for German cars.</p>
+        <nav>
+            <a href="../stage1/index.html"><i class="fa-solid fa-house"></i> Landing</a>
+            <a href="../stage4/index.html"><i class="fa-solid fa-arrow-left"></i> Stage 4</a>
+            <a href="#about"><i class="fa-solid fa-flag-checkered"></i> About</a>
+            <a href="#services"><i class="fa-solid fa-screwdriver-wrench"></i> Services</a>
+            <a href="#performance"><i class="fa-solid fa-bolt"></i> Performance</a>
+            <a href="#wheels"><i class="fa-solid fa-circle-dot"></i> Wheels</a>
+            <a href="#gallery"><i class="fa-solid fa-images"></i> Gallery</a>
+            <a href="#hours"><i class="fa-solid fa-clock"></i> Hours</a>
+            <a href="#contact"><i class="fa-solid fa-phone"></i> Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="hero" class="hero-section" style="max-width: 1200px; margin: 40px auto 0; padding: 0 24px;">
+        <div class="hero-content">
+            <h2>Elevating German Engineering to the Next Level</h2>
+            <p>From Stage 1 to Stage 3 – professional ECU remapping, exhaust systems, body kits and more.</p>
+            <a href="#performance" class="hero-btn"><i class="fa-solid fa-rocket"></i> Explore Packages</a>
+        </div>
+        <div class="hero-image-wrap">
+            <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=900"
+                alt="Modified BMW M4 with aggressive body kit and carbon fiber details" width="600" height="337" style="max-width: 450px; width: 100%; height: auto; border-radius: 8px; margin-top: 15px;">
+        </div>
+    </section>
+
+    <!-- Stage 5: <main> is the CSS Grid container -->
+    <main>
+
+        <section id="about">
+            <h2><i class="fa-solid fa-flag-checkered"></i> Welcome to German Torque Garage</h2>
+            <p>German Torque Garage is a specialist tuning workshop dedicated to BMW, Mercedes-Benz, Audi,
+                Volkswagen, and Porsche. We deliver professional ECU remapping, custom exhaust systems, sport
+                suspension setups, aerodynamic body kits, premium wheel packages, and top-tier detailing &mdash; all under
+                one roof.</p>
+        </section>
+
+        <section id="services">
+            <h2><i class="fa-solid fa-screwdriver-wrench"></i> Our Services</h2>
+            <ul class="service-list">
+                <li><i class="fa-solid fa-microchip"></i> ECU Remapping (Stage 1–3)</li>
+                <li><i class="fa-solid fa-fire"></i> Performance Exhaust Installation</li>
+                <li><i class="fa-solid fa-car-burst"></i> Sport Suspension Setup</li>
+                <li><i class="fa-solid fa-car-side"></i> Body Kit &amp; Wrap Installation</li>
+                <li><i class="fa-solid fa-circle-dot"></i> Wheel &amp; Tire Packages</li>
+                <li><i class="fa-solid fa-spray-can-sparkles"></i> Ceramic Coating &amp; Detailing</li>
+                <li><i class="fa-solid fa-film"></i> Window Tinting &amp; PPF</li>
+                <li><i class="fa-solid fa-cubes"></i> Carbon Fibre Parts &amp; Aero</li>
+            </ul>
+        </section>
+
+        <section id="performance">
+            <h2><i class="fa-solid fa-bolt"></i> Performance Tuning Packages</h2>
+            <p class="section-sub">Unlock your vehicle's true potential.</p>
+
+            <h3>BMW M340i (B58 Engine)</h3>
+            <div class="table-wrap">
+                <table>
+                    <caption>Stage 1–3 tuning packages for BMW M340i</caption>
+                    <thead>
+                        <tr><th>Package</th><th>Stock Power</th><th>New Power</th><th>Gain</th><th>Torque</th><th>Price</th><th>Action</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><span class="badge stage1">Stage 1</span></td><td>374 HP</td><td>420 HP</td><td class="gain">+46 HP</td><td>550 Nm</td><td class="price-cell">&euro;490</td><td><button type="button" class="btn-table"><i class="fa-solid fa-cart-plus"></i> Add</button></td></tr>
+                        <tr><td><span class="badge stage2">Stage 2</span></td><td>374 HP</td><td>480 HP</td><td class="gain">+106 HP</td><td>620 Nm</td><td class="price-cell">&euro;850</td><td><button type="button" class="btn-table"><i class="fa-solid fa-cart-plus"></i> Add</button></td></tr>
+                        <tr><td><span class="badge stage3">Stage 3</span></td><td>374 HP</td><td>550 HP</td><td class="gain">+176 HP</td><td>700 Nm</td><td class="price-cell">&euro;1,990</td><td><button type="button" class="btn-table"><i class="fa-solid fa-cart-plus"></i> Add</button></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>Mercedes-AMG C63 (M177 Engine)</h3>
+            <div class="table-wrap">
+                <table>
+                    <caption>Stage 1–3 tuning packages for Mercedes-AMG C63</caption>
+                    <thead>
+                        <tr><th>Package</th><th>Stock Power</th><th>New Power</th><th>Gain</th><th>Torque</th><th>Price</th><th>Action</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><span class="badge stage1">Stage 1</span></td><td>476 HP</td><td>540 HP</td><td class="gain">+64 HP</td><td>680 Nm</td><td class="price-cell">&euro;590</td><td><button type="button" class="btn-table"><i class="fa-solid fa-cart-plus"></i> Add</button></td></tr>
+                        <tr><td><span class="badge stage2">Stage 2</span></td><td>476 HP</td><td>620 HP</td><td class="gain">+144 HP</td><td>780 Nm</td><td class="price-cell">&euro;1,200</td><td><button type="button" class="btn-table"><i class="fa-solid fa-cart-plus"></i> Add</button></td></tr>
+                        <tr><td><span class="badge stage3">Stage 3</span></td><td>476 HP</td><td>720 HP</td><td class="gain">+244 HP</td><td>900 Nm</td><td class="price-cell">&euro;3,190</td><td><button type="button" class="btn-table"><i class="fa-solid fa-cart-plus"></i> Add</button></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="wheels">
+            <h2><i class="fa-solid fa-circle-dot"></i> Premium Wheel Catalogue</h2>
+            <div class="table-wrap">
+                <table>
+                    <caption>Forged and flow-formed wheel options (set of 4)</caption>
+                    <thead>
+                        <tr><th>Model</th><th>Brand</th><th>Size</th><th>ET Offset</th><th>Finish</th><th>Price (4 pcs)</th><th>Action</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>GTS-R Flow Formed</td><td>BBS</td><td>19&times;8.5</td><td>ET35</td><td>Satin Black</td><td class="price-cell">&euro;1,800</td><td><button type="button" class="btn-table"><i class="fa-solid fa-cart-plus"></i> Add</button></td></tr>
+                        <tr><td>RF-2 Rotary Forged</td><td>Vossen</td><td>20&times;9</td><td>ET42</td><td>Gloss Graphite</td><td class="price-cell">&euro;2,500</td><td><button type="button" class="btn-table"><i class="fa-solid fa-cart-plus"></i> Add</button></td></tr>
+                        <tr><td>ZP.Forged 15</td><td>Z-Performance</td><td>19&times;9.5</td><td>ET38</td><td>Brushed Bronze</td><td class="price-cell">&euro;1,380</td><td><button type="button" class="btn-table"><i class="fa-solid fa-cart-plus"></i> Add</button></td></tr>
+                        <tr><td>GT7 Monoblock</td><td>HRE</td><td>21&times;10</td><td>ET45</td><td>Frozen Dark Clear</td><td class="price-cell">&euro;4,750</td><td><button type="button" class="btn-table"><i class="fa-solid fa-cart-plus"></i> Add</button></td></tr>
+                        <tr><td>M52R</td><td>Brixton Forged</td><td>20&times;10.5</td><td>ET40</td><td>Satin Gunmetal</td><td class="price-cell">&euro;3,840</td><td><button type="button" class="btn-table"><i class="fa-solid fa-cart-plus"></i> Add</button></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <h2><i class="fa-solid fa-images"></i> Our Projects – Before &amp; After</h2>
+            <!-- Stage 5: gallery uses an inner grid -->
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <p class="gallery-label"><i class="fa-solid fa-circle-xmark"></i> BMW M4 – Before</p>
+                    <img src="../images/bmw_m4_before.png" alt="BMW M4 before modification">
+                </div>
+                <div class="gallery-item">
+                    <p class="gallery-label"><i class="fa-solid fa-circle-check"></i> BMW M4 – After</p>
+                    <img src="../images/bmw_m4_after.png" alt="BMW M4 after modification">
+                </div>
+                <div class="gallery-item">
+                    <p class="gallery-label"><i class="fa-solid fa-circle-xmark"></i> Mercedes AMG – Before</p>
+                    <img src="../images/amg_c63_before.png" alt="Mercedes-AMG before modification">
+                </div>
+                <div class="gallery-item">
+                    <p class="gallery-label"><i class="fa-solid fa-circle-check"></i> Mercedes AMG – After</p>
+                    <img src="../images/amg_c63_after.png" alt="Mercedes-AMG after modification">
+                </div>
+            </div>
+        </section>
+
+        <section id="hours">
+            <h2><i class="fa-solid fa-clock"></i> Working Hours</h2>
+            <div class="table-wrap">
+                <table>
+                    <caption>Workshop opening hours</caption>
+                    <thead><tr><th>Day</th><th>Hours</th></tr></thead>
+                    <tbody>
+                        <tr><td>Monday – Friday</td><td>09:00 – 19:00</td></tr>
+                        <tr><td>Saturday</td><td>10:00 – 17:00</td></tr>
+                        <tr><td>Sunday</td><td class="closed">Closed</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2><i class="fa-solid fa-phone"></i> Contact Us</h2>
+            <address>
+                <p><i class="fa-solid fa-envelope"></i> info@germantorquegarage.com</p>
+                <p><i class="fa-solid fa-phone"></i> +90 212 555 0 999</p>
+                <p><i class="fa-solid fa-location-dot"></i> Maslak, Sar&#305;yer / Istanbul, Turkey</p>
+            </address>
+        </section>
+
+    </main>
+
+    <footer>
+        <p><i class="fa-solid fa-gauge-high"></i> German Torque Garage – IST4130 Web Project &copy; 2026</p>
+        <p>Ahmet Efe Kaya | Emre Durak – Group 10</p>
+        <p><a href="../stage1/index.html">Back to Landing</a></p>
+    </footer>
+
+</body>
+</html>

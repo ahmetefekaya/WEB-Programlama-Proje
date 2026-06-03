@@ -1,0 +1,394 @@
+/* =======================================================
+   STAGE 4: Box Model — Margin, Padding & Border
+   Builds on Stage 3 design (same colors & fonts).
+   KEY DIFFERENCE vs Stage 3:
+     margin  = space OUTSIDE the element (between elements)
+     padding = space INSIDE the element (border to content)
+   ======================================================= */
+
+:root {
+    --red: #e10600;
+    --yellow: #f7c600;
+    --bg: #0c0e12;
+    --surface: #13161e;
+    --surface2: #1c2030;
+    --border: #2a3045;
+    --text: #e8eaf0;
+    --muted: #8890a8;
+}
+
+/* Stage 4: Reset — remove browser default margin/padding first */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Roboto', sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Orbitron', sans-serif;
+}
+
+h1 {
+    color: var(--red);
+    font-size: 2rem;
+}
+
+h2 {
+    color: var(--yellow);
+    font-size: 1.4rem;
+    margin-bottom: 14px;
+}
+
+/* margin: space below heading */
+h3 {
+    color: #fff;
+    font-size: 1rem;
+    margin-bottom: 8px;
+    margin-top: 24px;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--red);
+}
+
+address {
+    font-style: normal;
+}
+
+i {
+    color: var(--red);
+}
+
+/* HEADER — padding creates inner breathing room */
+header {
+    background-color: #171c28;
+    border-bottom: 3px solid var(--red);
+    /* border: visible edge of the box */
+    text-align: center;
+    padding: 32px 20px 24px;
+    /* padding: space between content and header edge */
+}
+
+.tagline {
+    color: var(--yellow);
+    font-family: 'Orbitron', sans-serif;
+    font-size: .85rem;
+    letter-spacing: 3px;
+    margin: 8px 0 4px;
+    /* margin: space above and below tagline */
+}
+
+.subtitle {
+    color: var(--muted);
+    font-size: .88rem;
+}
+
+/* NAV — Stage 6 ile birebir aynı */
+nav {
+    margin-top: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+}
+
+nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255, 255, 255, .05);
+    border: 1px solid var(--border);
+    border-radius: 50px;
+    padding: 7px 16px;
+    font-size: .82rem;
+    font-weight: 700;
+    letter-spacing: .5px;
+    color: #fff;
+    transition: all .25s ease;
+}
+
+nav a i {
+    color: var(--red);
+    font-size: .8rem;
+}
+
+nav a:hover {
+    background: var(--red);
+    border-color: var(--red);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 14px rgba(225, 6, 0, .4);
+}
+
+nav a:hover i {
+    color: #fff;
+}
+
+/* MAIN — max-width centered with margin: 0 auto */
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    /* margin: auto centers the block; 40px is top/bottom gap */
+    padding: 0 24px;
+    /* padding: inner horizontal breathing room */
+}
+
+/* SECTION — padding creates inner space; margin separates sections */
+section {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px;
+    /* padding: content won't touch the border */
+    margin-bottom: 28px;
+    /* margin: gap between consecutive sections */
+}
+
+.section-sub {
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+/* TABLES */
+.table-wrap {
+    overflow-x: auto;
+    margin-top: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .9rem;
+}
+
+caption {
+    caption-side: bottom;
+    color: var(--muted);
+    font-size: .78rem;
+    font-style: italic;
+    padding: 6px;
+    /* padding: breathing room around caption */
+    text-align: left;
+}
+
+thead th {
+    background-color: var(--red);
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: .78rem;
+    letter-spacing: .5px;
+    text-align: left;
+    padding: 12px 14px;
+    /* padding: cell inner spacing */
+}
+
+tbody td {
+    background-color: var(--surface2);
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+    padding: 10px 14px;
+    /* padding: cell inner spacing */
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover td {
+    background-color: #222840;
+}
+
+.gain {
+    color: #4dfa8a;
+    font-weight: 700;
+}
+
+.price-cell {
+    color: var(--yellow);
+    font-weight: 700;
+}
+
+.closed {
+    color: var(--red);
+    font-weight: 700;
+}
+
+/* Stage Badges */
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    /* padding: inner badge spacing */
+    border-radius: 50px;
+    font-size: .75rem;
+    font-weight: 700;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: .5px;
+}
+
+.stage1 {
+    background: rgba(100, 200, 100, .15);
+    color: #6dda88;
+    border: 1px solid #6dda88;
+}
+
+.stage2 {
+    background: rgba(247, 198, 0, .15);
+    color: var(--yellow);
+    border: 1px solid var(--yellow);
+}
+
+.stage3 {
+    background: rgba(225, 6, 0, .15);
+    color: #ff5544;
+    border: 1px solid #ff5544;
+}
+
+/* LISTS */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 0;
+    /* padding: row inner vertical space */
+    border-bottom: 1px solid var(--border);
+}
+
+li:last-child {
+    border-bottom: none;
+}
+
+li i {
+    color: var(--red);
+    width: 18px;
+}
+
+/* IMAGES */
+img {
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    max-width: 100%;
+    display: block;
+    margin-top: 16px;
+    /* margin: space above the image */
+}
+
+/* Hero section image */
+.hero-image-wrap img {
+    max-width: 450px;
+    width: 100%;
+    height: auto;
+}
+
+/* About section hero image */
+#about img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Gallery images — uniform size */
+#gallery img {
+    width: 280px;
+    max-width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--surface);
+    border-top: 3px solid var(--red);
+    text-align: center;
+    color: var(--muted);
+    font-size: .88rem;
+    padding: 28px 20px;
+    /* padding: inner footer spacing */
+    margin-top: 40px;
+    /* margin: gap between content and footer */
+}
+
+footer p {
+    margin-bottom: 6px;
+}
+
+footer i {
+    color: var(--red);
+}
+
+footer a {
+    color: var(--yellow);
+}
+
+/* ADDRESS */
+address p {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    /* padding: row inner spacing */
+    border-bottom: 1px solid var(--border);
+}
+
+address p:last-child {
+    border-bottom: none;
+}
+
+/* Action button — type="button" does nothing (no JS in Stage 4) */
+.btn-table {
+    background: linear-gradient(135deg, var(--red), #cc0500);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 6px 14px;
+    /* padding: inner button spacing */
+    font-size: .78rem;
+    font-weight: 700;
+    font-family: 'Roboto', sans-serif;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+    transition: all .2s;
+}
+
+.btn-table:hover {
+    background: linear-gradient(135deg, var(--yellow), #e8b800);
+    color: #101114;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 12px rgba(247, 198, 0, .4);
+}
+
+.btn-table i {
+    color: inherit;
+}
+
+.btn-table:hover i {
+    color: #101114;
+}

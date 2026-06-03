@@ -1,0 +1,195 @@
+/* ===================================================
+   Stage 1 – Landing Page (index.html)
+   =================================================== */
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #0c0e12;
+    color: #e8eaf0;
+    min-height: 100vh;
+}
+
+header {
+    background: linear-gradient(135deg, #0d1018, #171c28);
+    border-bottom: 3px solid #e10600;
+    text-align: center;
+    padding: 50px 20px 40px;
+}
+
+header h1 {
+    font-family: 'Orbitron', sans-serif;
+    color: #e10600;
+    font-size: clamp(1.6rem, 4vw, 2.8rem);
+    margin-bottom: 12px;
+}
+
+header h1 i { color: #e10600; }
+
+header p {
+    color: #8890a8;
+    font-size: 1rem;
+    margin-bottom: 6px;
+}
+
+.tagline {
+    font-family: 'Orbitron', sans-serif;
+    color: #f7c600;
+    font-size: .85rem;
+    letter-spacing: 3px;
+    margin: 10px 0;
+}
+
+main {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 24px 80px;
+}
+
+/* Group info card */
+.group-card {
+    background: #13161e;
+    border: 1px solid #2a3045;
+    border-radius: 14px;
+    padding: 32px;
+    margin-bottom: 48px;
+    text-align: center;
+}
+
+.group-card h2 {
+    font-family: 'Orbitron', sans-serif;
+    color: #f7c600;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.group-card table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .95rem;
+}
+
+.group-card th {
+    background: #e10600;
+    color: #fff;
+    padding: 10px 16px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: .8rem;
+}
+
+.group-card td {
+    background: #1c2030;
+    padding: 10px 16px;
+    border-bottom: 1px solid #2a3045;
+    color: #e8eaf0;
+}
+
+.group-card tr:last-child td { border-bottom: none; }
+
+.business-tag {
+    display: inline-block;
+    background: rgba(225, 6, 0, .15);
+    border: 1px solid #e10600;
+    color: #ff5544;
+    padding: 6px 18px;
+    border-radius: 50px;
+    font-size: .85rem;
+    font-weight: 700;
+    margin-top: 16px;
+}
+
+/* Stage cards grid */
+.stages-title {
+    font-family: 'Orbitron', sans-serif;
+    color: #f7c600;
+    font-size: 1.1rem;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.stages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.stage-card {
+    background: #13161e;
+    border: 1px solid #2a3045;
+    border-radius: 14px;
+    padding: 28px 24px;
+    text-decoration: none;
+    color: #e8eaf0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: all .25s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.stage-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #e10600, #f7c600);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .3s ease;
+}
+
+.stage-card:hover {
+    border-color: #e10600;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 28px rgba(225, 6, 0, .25);
+}
+
+.stage-card:hover::before { transform: scaleX(1); }
+
+.stage-num {
+    font-family: 'Orbitron', sans-serif;
+    font-size: .75rem;
+    color: #e10600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.stage-card h3 {
+    font-family: 'Orbitron', sans-serif;
+    color: #fff;
+    font-size: .95rem;
+}
+
+.stage-card p {
+    color: #8890a8;
+    font-size: .85rem;
+    flex: 1;
+}
+
+.stage-card .go {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #e10600;
+    font-size: .82rem;
+    font-weight: 700;
+}
+
+.stage-card .go i { color: #e10600; }
+
+footer {
+    text-align: center;
+    padding: 24px;
+    background: #13161e;
+    border-top: 3px solid #e10600;
+    color: #8890a8;
+    font-size: .85rem;
+}
+
+footer i { color: #e10600; }
